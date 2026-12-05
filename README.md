@@ -493,7 +493,7 @@ If you find this project useful, consider giving this repository a ⭐ Star.
 
   **Built with ❤️ using Power BI | DAX | Power Query**
 
-  **Author: 
+  Author: 
   kunal rajput
 
 </p>
