@@ -97,3 +97,404 @@ The Myntra Product Analysis Dashboard provides a consolidated view of product sa
 **Project Name:** Myntra Product Analysis Dashboard  
 **Project Type:** Data Analytics & Business Intelligence  
 **Data Period:** 31-May-2025
+# 🛍️ Myntra Sales & Product Analytics Dashboard
+
+<p align="center">
+
+  **An Interactive E-Commerce Business Intelligence Project Using Power BI**
+
+  ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=for-the-badge&logo=powerbi)
+  ![DAX](https://img.shields.io/badge/DAX-Analytics-purple?style=for-the-badge)
+  ![Power Query](https://img.shields.io/badge/Power%20Query-ETL-green?style=for-the-badge)
+  ![Domain](https://img.shields.io/badge/Domain-E--Commerce-blue?style=for-the-badge)
+
+</p>
+
+---
+
+## 📌 1. Project Overview
+
+The **Myntra Sales & Product Analytics Dashboard** is a professional, two-page interactive Business Intelligence solution developed using Microsoft Power BI.
+
+The project transforms raw e-commerce data into meaningful business insights through data cleaning, transformation, data modeling, DAX calculations, and interactive visualizations.
+
+It helps analyze sales performance, revenue trends, product distribution, inventory management, brand performance, customer purchasing patterns, and order status.
+
+**Project Highlights:**
+- Interactive two-page Power BI dashboard
+- Sales and revenue performance monitoring
+- Product and inventory analysis
+- Brand-wise and category-wise performance
+- City-tier revenue contribution
+- Dynamic KPIs and time intelligence
+
+---
+
+## 🎯 2. Project Objectives
+
+- Analyze overall sales and revenue performance.
+- Monitor monthly order and revenue growth.
+- Identify top-performing brands and categories.
+- Understand sales distribution across city tiers.
+- Analyze product inventory by size.
+- Identify the top 10 revenue-generating products.
+- Monitor order status and distribution.
+- Support business decisions through data visualization.
+
+---
+
+## 📊 3. Key Performance Indicators
+
+| KPI | Performance |
+|---|---:|
+| Total Orders | 1,80,000 |
+| Total Revenue | ₹118.90 Crore |
+| Total Products | 2,500 |
+| Orders MoM Growth | -4.8% |
+| Revenue MoM Growth | -3.2% |
+| Dashboard Pages | 2 |
+| Reporting Date | 01-May-2025 |
+
+---
+
+## 📈 4. Dashboard Overview
+
+### Page 1: Sales Overview
+
+![Sales Overview](./ASSETS/SALES_OVERVIEW.png)
+
+The Sales Overview page provides a comprehensive view of business performance through KPIs, sales trends, and interactive charts.
+
+**Key Features:**
+
+- Total Orders KPI
+- Total Revenue KPI
+- Monthly Order Growth
+- Monthly Revenue Growth
+- Monthly Order Trend
+- Monthly Revenue Trend
+- Orders by City Tier
+- Orders by Product Category
+- Orders by Brand
+- Interactive Brand Filter
+- Category Filter
+- City Tier Filter
+- Dynamic Reporting Date
+- Page Navigation Buttons
+
+**Key Insights:**
+
+- Total orders reached 180,000.
+- Total revenue reached approximately ₹118.90 crore.
+- Tier 2 cities contributed 49.97% of total orders.
+- Tier 1 cities contributed 37.46% of total orders.
+- Tier 3 cities contributed 12.57% of total orders.
+- Kids Wear was the leading category with approximately 24,000 orders.
+- School Shoes recorded approximately 22,000 orders.
+- Nike led brand-wise order performance with approximately 19,600 orders.
+
+### Page 2: Product Analysis
+
+![Product Analysis](./ASSETS/PRODUCT%20ANALYSIS.png)
+
+The Product Analysis page focuses on product performance, inventory distribution, brand revenue, and order status.
+
+**Key Features:**
+
+- Total Products KPI
+- Product Distribution by Category
+- Size-wise Inventory Analysis
+- Brand-wise Revenue Analysis
+- City Tier Revenue Analysis
+- Top 10 Products by Revenue
+- Order Status Distribution
+- SKU-Level Product Analysis
+- Interactive Page Navigation
+
+**Key Insights:**
+
+- The product catalog contains 2,500 products.
+- Medium (M) has the highest inventory at approximately 500,000 units.
+- Large (L) accounts for approximately 380,000 units.
+- Small (S) accounts for approximately 370,000 units.
+- Nike generated approximately ₹13.32 crore in revenue.
+- Tier 2 cities generated approximately ₹59.33 crore.
+- Tier 1 cities generated approximately ₹44.64 crore.
+- Tier 3 cities generated approximately ₹14.93 crore.
+- Top 10 products collectively generated approximately ₹1.09 crore.
+
+---
+
+## 🛠️ 5. Tools & Technologies
+
+| Technology | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard Development |
+| Power Query | Data Cleaning & Transformation |
+| DAX | Calculations & KPIs |
+| Data Modeling | Relationship Management |
+| CSV | Data Source |
+| Power BI Desktop | Report Development |
+| GitHub | Project Documentation |
+
+---
+
+## 🗂️ 6. Dataset Structure
+
+The project uses multiple datasets to analyze e-commerce sales and product performance.
+
+| Dataset | Description |
+|---|---|
+| myntra_orders_master_ | Master Order Transactions |
+| myntra_product_catalog | Product and Inventory Details |
+| myntra_web_catalog | Online Product Catalog |
+| myntra_summer_orders | Summer Season Orders |
+| myntra_winter_orders | Winter Season Orders |
+| myntra_festive_orders | Festive Season Orders |
+| Date_Table | Date Dimension |
+| Inventory_Size | Size-wise Inventory Table |
+
+---
+
+## 🧹 7. Data Cleaning & Transformation
+
+Data preparation was performed using Power Query Editor.
+
+**Transformation Steps:**
+
+1. Imported raw CSV datasets.
+2. Checked data quality and consistency.
+3. Standardized column names.
+4. Configured appropriate data types.
+5. Prepared numerical and categorical columns.
+6. Organized date fields.
+7. Preserved Power Query Applied Steps.
+8. Prepared clean datasets for data modeling.
+
+---
+
+## 🔗 8. Data Modeling
+
+The data model connects order transactions with product and date information to support accurate analysis.
+
+**Modeling Components:**
+
+- Master Orders Table
+- Product Catalog
+- Date Dimension
+- SKU-Based Relationships
+- Date-Based Relationships
+- Calculated Inventory Table
+- DAX Business Measures
+- Filter Context Management
+
+This model enables dynamic filtering, revenue calculations, product-level analysis, and time-based reporting.
+
+---
+
+## 🧮 9. DAX Measures & Calculations
+
+The dashboard uses DAX measures to calculate important business performance indicators.
+
+**Key DAX Measures:**
+
+- Total Orders
+- Total Revenue
+- Average Order Value (AOV)
+- Total Products
+- Revenue in Crores
+- Previous Month Orders
+- Previous Month Revenue
+- Orders MoM Growth %
+- Revenue MoM Growth %
+- Dynamic Reporting Date
+- Inventory Units by Size
+
+**Business Calculation Formulas:**
+
+**Month-over-Month Growth**
+
+```DAX
+Growth % =
+DIVIDE(
+    [Current Month Value] - [Previous Month Value],
+    [Previous Month Value]
+) * 100
+```
+
+**Average Order Value**
+
+```DAX
+Average Order Value =
+DIVIDE(
+    [Total Revenue],
+    [Total Orders]
+)
+```
+
+**Revenue in Crores**
+
+```DAX
+Revenue in Crores =
+DIVIDE(
+    [Total Revenue],
+    10000000
+)
+```
+
+---
+
+## ⚙️ 10. Project Workflow
+
+```mermaid
+flowchart TD
+    A[Raw CSV Datasets] --> B[Power Query]
+    B --> C[Data Cleaning]
+    C --> D[Data Transformation]
+    D --> E[Data Modeling]
+    E --> F[Table Relationships]
+    F --> G[DAX Measures]
+    G --> H[Interactive Visualizations]
+    H --> I[Sales Overview]
+    H --> J[Product Analysis]
+    I --> K[Business Insights]
+    J --> K
+    K --> L[Data-Driven Decisions]
+```
+
+---
+
+## 🎨 11. Dashboard Design & User Experience
+
+The dashboard follows a professional visual theme inspired by Myntra branding.
+
+**Design Highlights:**
+
+- Professional dashboard layout
+- Dark navy header and navigation sidebar
+- Purple and green KPI indicators
+- Consistent chart color palette
+- Modern dashboard cards
+- Interactive slicers
+- Custom dashboard icons
+- Functional page navigation
+- Indian currency formatting
+- Dynamic reporting date
+- Revenue-based Top 10 filtering
+- Consistent typography and alignment
+
+---
+
+## 💡 12. Business Recommendations
+
+**1. Strengthen Tier 2 Market Strategy**
+
+Focus on Tier 2 cities because they contribute the highest share of orders and revenue.
+
+**2. Prioritize High-Performing Categories**
+
+Focus on Kids Wear and School Shoes for promotional campaigns and inventory planning.
+
+**3. Improve Inventory Management**
+
+Monitor inventory across XS, S, M, L, and XL sizes to maintain stock availability.
+
+**4. Investigate Monthly Sales Decline**
+
+Analyze pricing, promotions, seasonality, and customer demand to understand negative monthly growth.
+
+**5. Optimize Brand Performance**
+
+Evaluate high-performing brands such as Nike, Puma, and HRX for better assortment planning.
+
+**6. Improve Order Fulfillment**
+
+Analyze cancelled and returned orders to identify opportunities to improve delivery and customer experience.
+
+---
+
+## 🚀 13. Skills Demonstrated
+
+- Business Intelligence
+- Data Analytics
+- Data Cleaning
+- Data Transformation
+- Power Query
+- Data Modeling
+- DAX Calculations
+- Time Intelligence
+- KPI Development
+- Dashboard Design
+- Data Visualization
+- E-Commerce Analytics
+- Inventory Analysis
+- Sales Performance Analysis
+- Business Storytelling
+
+---
+
+## 📁 14. Repository Structure
+
+```text
+MYNTRA-SALES-PRODUCT-ANALYSIS-DASHBOARD/
+│
+├── ASSETS/
+│   ├── SALES_OVERVIEW.png
+│   └── PRODUCT ANALYSIS.png
+│
+├── DATASETS/
+│   └── MYNTRA_DATASETS.ZIP
+│
+├── MYNTRA_SALES_DASHBOARDS.pbix
+│
+└── README.md
+```
+
+---
+
+## 📥 15. How to Run the Project
+
+1. Download or clone this GitHub repository.
+2. Install Microsoft Power BI Desktop.
+3. Extract the dataset ZIP file.
+4. Open `MYNTRA_SALES_DASHBOARDS.pbix`.
+5. Configure the CSV source paths if required.
+6. Refresh the dataset.
+7. Explore the Sales Overview dashboard.
+8. Apply Brand, Category, and City Tier filters.
+9. Navigate to Product Analysis.
+10. Explore product inventory, revenue, and order performance.
+
+---
+
+## 🏆 16. Project Outcome
+
+This project demonstrates how Power BI can transform raw e-commerce datasets into meaningful and interactive business intelligence.
+
+By combining Power Query, data modeling, DAX calculations, and professional dashboard design, the project delivers insights into sales performance, product distribution, inventory management, and revenue contribution.
+
+---
+
+## 📢 17. Disclaimer
+
+This project is developed for educational and portfolio purposes. It is not an official Myntra business intelligence report and is not affiliated with Myntra.
+
+All insights and performance metrics are based on the datasets used in this project.
+
+---
+
+## ⭐ Support
+
+If you find this project useful, consider giving this repository a ⭐ Star.
+
+**Turning Raw Data into Meaningful Business Insights.**
+
+<p align="center">
+
+  **Built with ❤️ using Power BI | DAX | Power Query**
+
+  **Author: 
+  kunal rajput
+
+</p>
+
